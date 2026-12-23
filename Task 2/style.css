@@ -7,10 +7,7 @@
             outline: none;
         }
         .todolist{
-           color: #ffa;
-           max-width: 500px;
-           padding: 30px;
-           margin: 50px auto;
+          
            box-shadow:  rgba(0, 0, 0,0.24) 0px 3px 8px;
            border-radius: 20px;
            background: linear-gradient(45deg, #673AB7, #2196F3);
