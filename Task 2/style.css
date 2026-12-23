@@ -1,0 +1,54 @@
+  *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: monospace;
+            border: none;
+            outline: none;
+        }
+        .todolist{
+           color: #ffa;
+           max-width: 500px;
+           padding: 30px;
+           margin: 50px auto;
+           box-shadow:  rgba(0, 0, 0,0.24) 0px 3px 8px;
+           border-radius: 20px;
+           background: linear-gradient(45deg, #673AB7, #2196F3);
+        }
+        .todolist h1{
+             text-transform: uppercase;
+             padding-bottom: 5px;
+             width: fit-content;
+             margin: auto;
+             border-bottom: 2px solid;
+             border-radius: 2px;
+        }
+        .parent{
+            padding: 10px 0;
+        }
+        .card{
+            padding: 5px;
+            margin: 5px;
+            border: 2px solid  #ffa;
+            border-radius: 20px;
+            /* box-shadow: rgba(0, 0, 0,0.24) 0px 3px 8px;
+        } */}
+         label {
+            font-size: 10px;
+             color: #ffa;
+         }
+         input{
+            background-color: transparent;
+            border-bottom: 1px dotted #9e9d9d;
+             color: #ffa;
+         }
+         button{
+            background-color: transparent;
+            border: 1px solid #ffa;
+            color: #ffa;
+            padding: 2px 7px;
+            border-radius: 10px;
+         }
+         .btn{
+            text-align: center;
+         }
